@@ -1,0 +1,255 @@
+target,experiment,scheme,model,station_id,n,rmse,mae,bias,picp,interval_width
+Tmean,A,loso,T1a Ridge (fixed lapse),ALM,2192,4.820112,3.825382,-0.3617985,,
+Tmean,A,loso,T1a Ridge (fixed lapse),ASS,1096,4.2766,3.4232235,2.7545962,,
+Tmean,A,loso,T1a Ridge (fixed lapse),BAL,2192,4.38457,3.483603,-0.25258112,,
+Tmean,A,loso,T1a Ridge (fixed lapse),ESI,2192,4.9357696,3.7971485,0.8899063,,
+Tmean,A,loso,T1a Ridge (fixed lapse),KAM,2192,5.2238193,4.1989236,-1.7204077,,
+Tmean,A,loso,T1a Ridge (fixed lapse),KEG,2192,4.331021,3.2444162,1.630983,,
+Tmean,A,loso,T1a Ridge (fixed lapse),MYN,2192,4.231759,3.3752844,-0.33950236,,
+Tmean,A,loso,T1a Ridge (fixed lapse),SHY,2192,4.6579523,3.7375407,-1.5153937,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),ALM,2192,4.39479,3.4841528,-0.36619607,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),ASS,1096,4.427437,3.5059445,2.756008,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),BAL,2192,4.0669165,3.2022455,-0.24959102,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),ESI,2192,4.6023283,3.556679,0.88571465,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),KAM,2192,5.2818108,4.1918635,-1.7226876,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),KEG,2192,4.3331065,3.2452846,1.630986,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),MYN,2192,3.70111,2.9002311,-0.3929115,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),SHY,2192,4.50723,3.6288404,-1.5339667,,
+Tmean,A,loso,T2 Random Forest,ALM,2192,4.260411,3.409793,-1.3571625,,
+Tmean,A,loso,T2 Random Forest,ASS,1096,5.1641126,4.1682234,3.6092157,,
+Tmean,A,loso,T2 Random Forest,BAL,2192,4.4974723,3.53742,2.479359,,
+Tmean,A,loso,T2 Random Forest,ESI,2192,4.380515,3.3744328,1.3265113,,
+Tmean,A,loso,T2 Random Forest,KAM,2192,4.8489366,3.771573,0.13908397,,
+Tmean,A,loso,T2 Random Forest,KEG,2192,4.9622946,4.096969,-3.1349132,,
+Tmean,A,loso,T2 Random Forest,MYN,2192,4.464782,3.5301032,2.837617,,
+Tmean,A,loso,T2 Random Forest,SHY,2192,5.8240185,4.666736,-3.5805438,,
+Tmean,A,loso,T3 XGBoost,ALM,2192,4.2936907,3.435707,-1.3362507,0.8727189781021898,16.068449
+Tmean,A,loso,T3 XGBoost,ASS,1096,4.4441705,3.6702077,3.2148852,0.8585766423357665,13.909789
+Tmean,A,loso,T3 XGBoost,BAL,2192,4.4958596,3.5265865,2.4422784,0.9297445255474452,15.378644
+Tmean,A,loso,T3 XGBoost,ESI,2192,4.4057283,3.380369,1.336824,0.9498175182481752,15.974228
+Tmean,A,loso,T3 XGBoost,KAM,2192,4.864332,3.7893467,0.10508162,0.9101277372262774,15.624749
+Tmean,A,loso,T3 XGBoost,KEG,2192,6.8174353,5.795779,5.6936016,0.8270985401459854,16.633097
+Tmean,A,loso,T3 XGBoost,MYN,2192,4.477224,3.538408,2.8423471,0.8567518248175182,14.355816
+Tmean,A,loso,T3 XGBoost,SHY,2192,5.633258,4.551737,-3.5460567,0.8553832116788321,13.943093
+Tmean,A,temporal,Ref station climatology,ALM,731,4.17512,3.3225749,-0.47644472,,
+Tmean,A,temporal,Ref station climatology,BAL,731,3.8713932,3.061581,-0.4405547,,
+Tmean,A,temporal,Ref station climatology,ESI,731,4.2875013,3.3990538,-0.56282544,,
+Tmean,A,temporal,Ref station climatology,KAM,731,4.7065854,3.7721286,-0.52509993,,
+Tmean,A,temporal,Ref station climatology,KEG,731,3.644178,2.8844833,-0.4375447,,
+Tmean,A,temporal,Ref station climatology,MYN,731,3.5885754,2.832961,-0.46266022,,
+Tmean,A,temporal,Ref station climatology,SHY,731,4.021021,3.2423117,-0.44023874,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),ALM,731,4.5376773,3.6377113,-0.73615897,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),BAL,731,4.1356997,3.3247151,-0.7332175,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),ESI,731,4.524661,3.548225,0.025819875,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),KAM,731,5.072379,4.1340046,-1.9324017,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),KEG,731,3.823437,2.9476097,0.897327,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),MYN,731,4.0047174,3.2508688,-0.78222054,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),SHY,731,4.5203223,3.670851,-1.800928,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),ALM,731,4.2144017,3.3666432,-0.7378257,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),BAL,731,3.9174025,3.1271646,-0.7321738,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),ESI,731,4.250622,3.3310413,0.024305401,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),KAM,731,5.1091437,4.103526,-1.9333051,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),KEG,731,3.8188102,2.9450326,0.89728975,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),MYN,731,3.6477144,2.897491,-0.78033996,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),SHY,731,4.4013863,3.6027167,-1.8003037,,
+Tmean,A,temporal,T2 Random Forest,ALM,731,4.4981737,3.527728,-0.5810315,,
+Tmean,A,temporal,T2 Random Forest,BAL,731,4.075601,3.208691,-0.414448,,
+Tmean,A,temporal,T2 Random Forest,ESI,731,4.6265097,3.5895596,-0.49242318,,
+Tmean,A,temporal,T2 Random Forest,KAM,731,5.0430603,3.9649904,-0.5024972,,
+Tmean,A,temporal,T2 Random Forest,KEG,731,3.8463607,3.0181165,-0.4769986,,
+Tmean,A,temporal,T2 Random Forest,MYN,731,3.791585,2.9948556,-0.45048362,,
+Tmean,A,temporal,T2 Random Forest,SHY,731,4.241725,3.3608966,-0.49295565,,
+Tmean,A,temporal,T3 XGBoost,ALM,731,4.411363,3.4568238,-0.5073461,0.9001367989056087,15.950606
+Tmean,A,temporal,T3 XGBoost,BAL,731,4.038455,3.1771905,-0.42356327,0.9302325581395349,14.611829
+Tmean,A,temporal,T3 XGBoost,ESI,731,4.510485,3.517696,-0.50989723,0.9001367989056087,15.654737
+Tmean,A,temporal,T3 XGBoost,KAM,731,4.8906765,3.8464813,-0.5666781,0.9069767441860465,16.872135
+Tmean,A,temporal,T3 XGBoost,KEG,731,3.8719947,3.0375228,-0.45092744,0.908344733242134,13.829642
+Tmean,A,temporal,T3 XGBoost,MYN,731,3.7850344,2.9820054,-0.4348453,0.9247606019151847,13.464528
+Tmean,A,temporal,T3 XGBoost,SHY,731,4.181391,3.3226006,-0.5336695,0.905608755129959,15.037072
+Tmean,B,loso,T1a Ridge (fixed lapse),ALM,2192,3.5449438,2.809286,-0.6294644,,
+Tmean,B,loso,T1a Ridge (fixed lapse),ASS,1096,3.4869657,2.6579242,1.4622047,,
+Tmean,B,loso,T1a Ridge (fixed lapse),BAL,2192,3.461324,2.6767843,-0.0456933,,
+Tmean,B,loso,T1a Ridge (fixed lapse),ESI,2192,3.7473426,2.8126888,1.0497159,,
+Tmean,B,loso,T1a Ridge (fixed lapse),KAM,2192,3.622189,2.8256783,-0.15083393,,
+Tmean,B,loso,T1a Ridge (fixed lapse),KEG,2192,3.3989725,2.5791774,0.23440538,,
+Tmean,B,loso,T1a Ridge (fixed lapse),MYN,2192,3.996809,3.0690463,1.5999374,,
+Tmean,B,loso,T1a Ridge (fixed lapse),SHY,2192,4.3814125,3.6310344,-2.8615654,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),ALM,2192,3.541122,2.8000531,-0.62245077,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),ASS,1096,3.4849133,2.6569366,1.4602932,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),BAL,2192,3.4746623,2.6914024,-0.023158053,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),ESI,2192,3.7388446,2.800311,1.0480406,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),KAM,2192,3.6320662,2.8341546,-0.16663814,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),KEG,2192,3.39735,2.5797415,0.21633032,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),MYN,2192,4.056504,3.159873,1.6826973,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),SHY,2192,4.552337,3.7751727,-3.0948482,,
+Tmean,B,loso,T2 Random Forest,ALM,2192,3.9450476,3.1632884,-2.6068234,,
+Tmean,B,loso,T2 Random Forest,ASS,1096,4.324414,3.368905,3.0266867,,
+Tmean,B,loso,T2 Random Forest,BAL,2192,4.2545915,3.3362806,2.3931186,,
+Tmean,B,loso,T2 Random Forest,ESI,2192,3.0777664,2.2882311,0.82282317,,
+Tmean,B,loso,T2 Random Forest,KAM,2192,3.4961007,2.6836312,1.1086498,,
+Tmean,B,loso,T2 Random Forest,KEG,2192,3.7893088,2.9818194,-1.83851,,
+Tmean,B,loso,T2 Random Forest,MYN,2192,4.951041,4.049225,3.7142036,,
+Tmean,B,loso,T2 Random Forest,SHY,2192,4.479718,3.5538225,-2.7255123,,
+Tmean,B,loso,T3 XGBoost,ALM,2192,4.207603,3.44066,-2.9140341,0.7942518248175182,14.139465
+Tmean,B,loso,T3 XGBoost,ASS,1096,3.924283,3.0210364,2.4996467,0.8248175182481752,12.198084
+Tmean,B,loso,T3 XGBoost,BAL,2192,4.264604,3.3955448,2.7773464,0.9206204379562044,13.498955
+Tmean,B,loso,T3 XGBoost,ESI,2192,3.482592,2.6152885,1.8793925,0.9502737226277372,13.45512
+Tmean,B,loso,T3 XGBoost,KAM,2192,3.2858639,2.5693018,0.8141806,0.9384124087591241,13.276247
+Tmean,B,loso,T3 XGBoost,KEG,2192,4.5737863,3.526407,3.1266177,0.8480839416058394,12.739873
+Tmean,B,loso,T3 XGBoost,MYN,2192,4.802967,3.8974867,3.5552669,0.7860401459854015,13.195914
+Tmean,B,loso,T3 XGBoost,SHY,2192,4.59029,3.728188,-3.18363,0.9005474452554745,13.453398
+Tmean,B,temporal,T1a Ridge (fixed lapse),ALM,731,3.509491,2.819145,-1.4278064,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),BAL,731,3.3807604,2.6675766,-0.8792166,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),ESI,731,3.2504137,2.5070508,-0.12396638,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),KAM,731,3.536019,2.824526,-1.2959491,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),KEG,731,3.208619,2.5118315,-0.47916168,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),MYN,731,3.5095925,2.7644424,-0.21935299,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),SHY,731,4.0946407,3.4123695,-2.7727668,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),ALM,731,3.5473795,2.851657,-1.4520798,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),BAL,731,3.387132,2.6677878,-0.8636042,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),ESI,731,3.2569795,2.517782,-0.12249912,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),KAM,731,3.5103118,2.8003278,-1.2697301,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),KEG,731,3.21674,2.5208921,-0.501029,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),MYN,731,3.504402,2.7579896,-0.18705405,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),SHY,731,4.158319,3.464114,-2.8678088,,
+Tmean,B,temporal,T2 Random Forest,ALM,731,4.1060233,3.2226937,-1.8557609,,
+Tmean,B,temporal,T2 Random Forest,BAL,731,3.3187468,2.6377664,-0.62632054,,
+Tmean,B,temporal,T2 Random Forest,ESI,731,3.606627,2.708707,-0.79091,,
+Tmean,B,temporal,T2 Random Forest,KAM,731,3.8261817,2.9361808,-1.0670385,,
+Tmean,B,temporal,T2 Random Forest,KEG,731,3.3575416,2.6091073,-1.0350522,,
+Tmean,B,temporal,T2 Random Forest,MYN,731,3.3899107,2.6514807,-0.6215039,,
+Tmean,B,temporal,T2 Random Forest,SHY,731,3.285017,2.6148343,-0.702198,,
+Tmean,B,temporal,T3 XGBoost,ALM,731,3.6294153,2.8471694,-1.1446857,0.801641586867305,13.098876
+Tmean,B,temporal,T3 XGBoost,BAL,731,3.2929058,2.5871713,-0.6956034,0.945280437756498,13.523048
+Tmean,B,temporal,T3 XGBoost,ESI,731,3.3785467,2.5969274,-0.779023,0.8809849521203831,12.900953
+Tmean,B,temporal,T3 XGBoost,KAM,731,3.6838906,2.9065897,-1.4422082,0.8946648426812586,12.917252
+Tmean,B,temporal,T3 XGBoost,KEG,731,3.3507705,2.636611,-1.0126717,0.8755129958960328,12.188849
+Tmean,B,temporal,T3 XGBoost,MYN,731,3.3618994,2.6330297,-0.74048996,0.9398084815321477,13.199705
+Tmean,B,temporal,T3 XGBoost,SHY,731,3.2816234,2.5591927,-0.70307726,0.9316005471956225,13.251277
+Tmin,A,loso,T1a Ridge (fixed lapse),ALM,2192,4.4326277,3.5430417,-0.6980454,,
+Tmin,A,loso,T1a Ridge (fixed lapse),ASS,1096,6.3132644,5.4479885,5.307226,,
+Tmin,A,loso,T1a Ridge (fixed lapse),BAL,2192,4.1722164,3.2946758,-0.4885004,,
+Tmin,A,loso,T1a Ridge (fixed lapse),ESI,2192,4.7009673,3.570087,1.0037915,,
+Tmin,A,loso,T1a Ridge (fixed lapse),KAM,2192,5.65495,4.610671,-2.885216,,
+Tmin,A,loso,T1a Ridge (fixed lapse),KEG,2192,5.267738,3.989861,3.1728334,,
+Tmin,A,loso,T1a Ridge (fixed lapse),MYN,2192,4.356453,3.4770982,-1.4161203,,
+Tmin,A,loso,T1a Ridge (fixed lapse),SHY,2192,4.9630947,3.9840083,-2.346764,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),ALM,2192,4.2127066,3.3853006,-0.7020599,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),ASS,1096,6.390282,5.477796,5.307226,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),BAL,2192,4.0131454,3.1546593,-0.46066037,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),ESI,2192,4.528941,3.49647,0.9998698,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),KAM,2192,5.655137,4.570068,-2.887263,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),KEG,2192,5.268801,3.9891112,3.1728363,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),MYN,2192,4.1553974,3.3583658,-1.4686859,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),SHY,2192,4.862565,3.926744,-2.364141,,
+Tmin,A,loso,T2 Random Forest,ALM,2192,4.155647,3.3614268,-1.5670822,,
+Tmin,A,loso,T2 Random Forest,ASS,1096,7.686223,6.730077,6.620005,,
+Tmin,A,loso,T2 Random Forest,BAL,2192,4.7098303,3.6739745,2.9080086,,
+Tmin,A,loso,T2 Random Forest,ESI,2192,4.3804784,3.3839285,1.5587479,,
+Tmin,A,loso,T2 Random Forest,KAM,2192,4.768402,3.7466898,-1.0279132,,
+Tmin,A,loso,T2 Random Forest,KEG,2192,5.734954,4.8011527,-4.0352244,,
+Tmin,A,loso,T2 Random Forest,MYN,2192,4.2680235,3.235286,2.2431269,,
+Tmin,A,loso,T2 Random Forest,SHY,2192,8.045723,6.8774853,-6.568945,,
+Tmin,A,loso,T3 XGBoost,ALM,2192,4.1913624,3.397059,-1.5578172,0.8909671532846716,15.546014
+Tmin,A,loso,T3 XGBoost,ASS,1096,5.224915,4.4062095,4.0764117,0.791970802919708,14.734346
+Tmin,A,loso,T3 XGBoost,BAL,2192,4.6914263,3.6475306,2.8448699,0.9484489051094891,15.85003
+Tmin,A,loso,T3 XGBoost,ESI,2192,4.425791,3.400766,1.5907348,0.9425182481751825,15.425824
+Tmin,A,loso,T3 XGBoost,KAM,2192,4.787545,3.764068,-1.0391603,0.8594890510948905,15.187557
+Tmin,A,loso,T3 XGBoost,KEG,2192,8.723799,7.7688293,7.7279024,0.6336678832116789,16.181604
+Tmin,A,loso,T3 XGBoost,MYN,2192,4.289642,3.2480147,2.2518432,0.8727189781021898,14.057814
+Tmin,A,loso,T3 XGBoost,SHY,2192,7.9301805,6.8124175,-6.544581,0.7541058394160584,14.558816
+Tmin,A,temporal,Ref station climatology,ALM,731,4.0111184,3.1803515,-0.3060101,,
+Tmin,A,temporal,Ref station climatology,BAL,731,3.8595066,3.0106137,-0.44873026,,
+Tmin,A,temporal,Ref station climatology,ESI,731,4.282181,3.4022253,-0.8362983,,
+Tmin,A,temporal,Ref station climatology,KAM,731,4.7039413,3.754717,-0.4196954,,
+Tmin,A,temporal,Ref station climatology,KEG,731,3.8711147,2.9460826,-0.30016628,,
+Tmin,A,temporal,Ref station climatology,MYN,731,3.8278294,2.9748302,-0.3323961,,
+Tmin,A,temporal,Ref station climatology,SHY,731,4.091275,3.25879,-0.4437601,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),ALM,731,4.3125653,3.4602835,-0.9064006,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),BAL,731,4.032271,3.1987147,-0.97676045,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),ESI,731,4.3781347,3.4322891,-0.15243797,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),KAM,731,5.518575,4.533128,-2.8614724,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),KEG,731,4.5336185,3.2958026,2.2605739,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),MYN,731,4.165353,3.3197792,-1.323748,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),SHY,731,4.904736,3.983215,-2.5509472,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),ALM,731,4.0990043,3.2896566,-0.86614764,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),BAL,731,3.9551964,3.1321707,-1.00282,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),ESI,731,4.1964717,3.2881343,-0.115911275,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),KAM,731,5.504775,4.477415,-2.8398912,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),KEG,731,4.516878,3.2947147,2.2609594,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),MYN,731,4.0650506,3.2671268,-1.3702823,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),SHY,731,4.8431706,3.9644265,-2.5667493,,
+Tmin,A,temporal,T2 Random Forest,ALM,731,4.26246,3.363534,-0.4268629,,
+Tmin,A,temporal,T2 Random Forest,BAL,731,4.0134673,3.0988393,-0.4427232,,
+Tmin,A,temporal,T2 Random Forest,ESI,731,4.516806,3.5449471,-0.6551541,,
+Tmin,A,temporal,T2 Random Forest,KAM,731,5.0052457,3.9659014,-0.49165642,,
+Tmin,A,temporal,T2 Random Forest,KEG,731,4.1285067,3.1099155,-0.3189285,,
+Tmin,A,temporal,T2 Random Forest,MYN,731,4.0036783,3.078628,-0.30190998,,
+Tmin,A,temporal,T2 Random Forest,SHY,731,4.296696,3.3755515,-0.46531484,,
+Tmin,A,temporal,T3 XGBoost,ALM,731,4.180753,3.2833595,-0.338134,0.9165526675786594,15.201331
+Tmin,A,temporal,T3 XGBoost,BAL,731,3.9751265,3.0787048,-0.42746043,0.9151846785225718,14.04045
+Tmin,A,temporal,T3 XGBoost,ESI,731,4.418038,3.461236,-0.7529022,0.9220246238030095,15.513483
+Tmin,A,temporal,T3 XGBoost,KAM,731,4.822646,3.8387015,-0.4951786,0.9179206566347469,16.482336
+Tmin,A,temporal,T3 XGBoost,KEG,731,4.116932,3.1067297,-0.30464333,0.9288645690834473,14.340056
+Tmin,A,temporal,T3 XGBoost,MYN,731,3.962468,3.045503,-0.30205804,0.9274965800273598,13.761176
+Tmin,A,temporal,T3 XGBoost,SHY,731,4.1633224,3.2844598,-0.54862565,0.905608755129959,15.718563
+Tmin,B,loso,T1a Ridge (fixed lapse),ALM,2192,3.8208082,2.993685,-0.32697427,,
+Tmin,B,loso,T1a Ridge (fixed lapse),ASS,1096,5.544927,4.580505,4.2428236,,
+Tmin,B,loso,T1a Ridge (fixed lapse),BAL,2192,3.8036022,2.915651,-0.24613649,,
+Tmin,B,loso,T1a Ridge (fixed lapse),ESI,2192,4.188735,3.2128882,0.8736327,,
+Tmin,B,loso,T1a Ridge (fixed lapse),KAM,2192,4.275139,3.4805424,-1.672367,,
+Tmin,B,loso,T1a Ridge (fixed lapse),KEG,2192,4.50416,3.4377832,1.7709932,,
+Tmin,B,loso,T1a Ridge (fixed lapse),MYN,2192,3.9424582,2.9928982,0.27595288,,
+Tmin,B,loso,T1a Ridge (fixed lapse),SHY,2192,4.941083,4.1352034,-3.3445003,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),ALM,2192,3.8101385,2.9779446,-0.32387987,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),ASS,1096,5.5412316,4.577385,4.236856,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),BAL,2192,3.8135092,2.9270463,-0.21521568,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),ESI,2192,4.1670957,3.1861513,0.87790895,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),KAM,2192,4.2765,3.4821968,-1.6752343,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),KEG,2192,4.495747,3.4345877,1.7544034,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),MYN,2192,3.9463506,3.0009308,0.35571238,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),SHY,2192,5.1841345,4.344222,-3.6579645,,
+Tmin,B,loso,T2 Random Forest,ALM,2192,3.959642,3.15601,-2.3232741,,
+Tmin,B,loso,T2 Random Forest,ASS,1096,6.48307,5.5035167,5.341246,,
+Tmin,B,loso,T2 Random Forest,BAL,2192,4.548142,3.4858403,2.5485947,,
+Tmin,B,loso,T2 Random Forest,ESI,2192,3.5830235,2.7091227,1.3367832,,
+Tmin,B,loso,T2 Random Forest,KAM,2192,3.7503846,2.9444356,-0.4769936,,
+Tmin,B,loso,T2 Random Forest,KEG,2192,5.140497,4.1590223,-2.7597885,,
+Tmin,B,loso,T2 Random Forest,MYN,2192,4.68693,3.68555,3.1532018,,
+Tmin,B,loso,T2 Random Forest,SHY,2192,6.064799,5.0801597,-4.596453,,
+Tmin,B,loso,T3 XGBoost,ALM,2192,4.660249,3.8658576,-3.3164766,0.8521897810218978,13.9758415
+Tmin,B,loso,T3 XGBoost,ASS,1096,4.9311337,4.0749345,3.6685393,0.7728102189781022,13.639474
+Tmin,B,loso,T3 XGBoost,BAL,2192,4.609343,3.5467093,2.87769,0.9502737226277372,14.599855
+Tmin,B,loso,T3 XGBoost,ESI,2192,4.102753,3.1523776,2.3283417,0.9338503649635036,13.552125
+Tmin,B,loso,T3 XGBoost,KAM,2192,3.5133364,2.778339,-0.590708,0.8914233576642335,13.789758
+Tmin,B,loso,T3 XGBoost,KEG,2192,6.6494536,5.486729,5.354969,0.7153284671532847,13.188993
+Tmin,B,loso,T3 XGBoost,MYN,2192,4.483297,3.4540565,2.8651054,0.863594890510949,13.554324
+Tmin,B,loso,T3 XGBoost,SHY,2192,6.511387,5.6403627,-5.375497,0.7650547445255474,14.135282
+Tmin,B,temporal,T1a Ridge (fixed lapse),ALM,731,3.7063634,2.9451823,-1.1531637,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),BAL,731,3.823168,2.998295,-1.0252795,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),ESI,731,3.6983426,2.8835096,-0.3679066,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),KAM,731,4.345965,3.5741148,-2.3074625,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),KEG,731,3.923191,2.954568,0.75941086,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),MYN,731,3.9847927,3.1314235,-0.8181242,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),SHY,731,4.7030563,3.9797697,-3.1985388,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),ALM,731,3.7572198,2.9732838,-1.1850505,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),BAL,731,3.821684,2.9929225,-1.005837,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),ESI,731,3.720315,2.8901882,-0.36418906,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),KAM,731,4.3216405,3.557942,-2.2710419,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),KEG,731,3.9258077,2.9678054,0.7300672,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),MYN,731,3.946088,3.0999525,-0.7767191,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),SHY,731,4.7919183,4.0525794,-3.3274162,,
+Tmin,B,temporal,T2 Random Forest,ALM,731,3.9006486,3.0190787,-1.0695713,,
+Tmin,B,temporal,T2 Random Forest,BAL,731,3.6567824,2.8245573,-0.5380587,,
+Tmin,B,temporal,T2 Random Forest,ESI,731,3.8797832,2.9241648,-0.67672837,,
+Tmin,B,temporal,T2 Random Forest,KAM,731,4.172289,3.2694635,-1.2290871,,
+Tmin,B,temporal,T2 Random Forest,KEG,731,3.8439488,2.913336,-0.7093253,,
+Tmin,B,temporal,T2 Random Forest,MYN,731,3.654125,2.8043165,-0.35164115,,
+Tmin,B,temporal,T2 Random Forest,SHY,731,3.7647815,2.9837224,-0.8588519,,
+Tmin,B,temporal,T3 XGBoost,ALM,731,3.7119308,2.8776057,-0.59931666,0.8440492476060192,12.999663
+Tmin,B,temporal,T3 XGBoost,BAL,731,3.6303837,2.817339,-0.60758066,0.9220246238030095,13.59584
+Tmin,B,temporal,T3 XGBoost,ESI,731,3.796455,2.921649,-0.95032156,0.8864569083447332,13.180725
+Tmin,B,temporal,T3 XGBoost,KAM,731,4.030635,3.247316,-1.490491,0.8522571819425444,13.117937
+Tmin,B,temporal,T3 XGBoost,KEG,731,3.872939,2.9660654,-0.5298863,0.9233926128590971,14.105613
+Tmin,B,temporal,T3 XGBoost,MYN,731,3.5930665,2.76785,-0.53735864,0.9261285909712722,13.451642
+Tmin,B,temporal,T3 XGBoost,SHY,731,3.675469,2.839517,-0.6511374,0.8946648426812586,14.480906

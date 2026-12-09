@@ -1,0 +1,136 @@
+{
+  "training_period": [
+    "2020-01-01",
+    "2025-12-31"
+  ],
+  "test_period": "2026 observations only; rows after today's date are discarded",
+  "primary_stations": [
+    "ALM",
+    "KAM",
+    "SHY",
+    "BAL",
+    "MYN",
+    "ESI",
+    "KEG"
+  ],
+  "excluded_station": "ASS (Assy)",
+  "expected_days_per_training_station": 2192,
+  "training_date_max": "2025-12-31",
+  "test_data_used_for_fit": false,
+  "test_data_used_for_preprocessing_or_scaler_fit": false,
+  "preprocessing": "Feature engineering is deterministic; StandardScaler is inside Ridge Pipeline and fitted only within training folds / final training fit; no imputation is performed.",
+  "ridge_hyperparameter_selection": "GroupKFold by station using training rows only.",
+  "variant_A": "Elevation and calendar season only.",
+  "variant_B": "Variant A plus same-day observed pressure anomaly, humidity, and wind; not an advance forecast when those values are not known.",
+  "models": {
+    "A/T1a_Ridge_fixed": {
+      "artifact": "A_T1a_Ridge_fixed.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy"
+      ],
+      "best_alpha": 0.01,
+      "cv": "GroupKFold by station; training period only"
+    },
+    "A/T1b_Ridge_seasonal": {
+      "artifact": "A_T1b_Ridge_seasonal.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy",
+        "elev_x_sin",
+        "elev_x_cos"
+      ],
+      "best_alpha": 10.0,
+      "cv": "GroupKFold by station; training period only"
+    },
+    "A/T2_RandomForest": {
+      "artifact": "A_T2_RandomForest.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy"
+      ],
+      "parameters": "300 trees; min_samples_leaf=10; random_state=42"
+    },
+    "A/T3_XGBoost": {
+      "artifact": "A_T3_XGBoost.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy"
+      ],
+      "parameters": "300 trees; learning_rate=0.05; max_depth=4; subsample=0.8; random_state=42"
+    },
+    "B/T1a_Ridge_fixed": {
+      "artifact": "B_T1a_Ridge_fixed.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy",
+        "pressure_anom_hpa",
+        "humidity_mean_pct",
+        "wind_mean_ms"
+      ],
+      "best_alpha": 0.01,
+      "cv": "GroupKFold by station; training period only"
+    },
+    "B/T1b_Ridge_seasonal": {
+      "artifact": "B_T1b_Ridge_seasonal.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy",
+        "elev_x_sin",
+        "elev_x_cos",
+        "pressure_anom_hpa",
+        "humidity_mean_pct",
+        "wind_mean_ms"
+      ],
+      "best_alpha": 10.0,
+      "cv": "GroupKFold by station; training period only"
+    },
+    "B/T2_RandomForest": {
+      "artifact": "B_T2_RandomForest.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy",
+        "pressure_anom_hpa",
+        "humidity_mean_pct",
+        "wind_mean_ms"
+      ],
+      "parameters": "300 trees; min_samples_leaf=10; random_state=42"
+    },
+    "B/T3_XGBoost": {
+      "artifact": "B_T3_XGBoost.joblib",
+      "features": [
+        "elev_km",
+        "sin_doy",
+        "cos_doy",
+        "pressure_anom_hpa",
+        "humidity_mean_pct",
+        "wind_mean_ms"
+      ],
+      "parameters": "300 trees; learning_rate=0.05; max_depth=4; subsample=0.8; random_state=42"
+    }
+  },
+  "python": "3.13.9",
+  "pandas": "2.3.3",
+  "sklearn": "1.7.2",
+  "xgboost": "3.4.1",
+  "test_first_date": "2026-01-01",
+  "test_last_date": "2026-09-30",
+  "test_rows_with_temperature": 1911,
+  "test_rows_by_station": {
+    "ALM": 273,
+    "BAL": 273,
+    "ESI": 273,
+    "KAM": 273,
+    "KEG": 273,
+    "MYN": 273,
+    "SHY": 273
+  },
+  "evaluation_completed": true
+}

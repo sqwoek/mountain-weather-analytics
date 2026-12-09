@@ -1,0 +1,8 @@
+experiment,feature,rmse_increase_c
+A,elevation,3.331463537501759
+A,season (sin+cos),8.86232986656003
+B,elevation,2.7978465386067617
+B,season (sin+cos),7.781844422351961
+B,pressure anomaly,0.8661551860824052
+B,humidity,1.3568495132248883
+B,wind,0.10013442900094978

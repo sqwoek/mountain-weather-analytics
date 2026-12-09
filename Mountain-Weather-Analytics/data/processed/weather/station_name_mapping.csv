@@ -1,0 +1,9 @@
+raw_name,has_mixed_alphabets,station_id,station_name
+Aлматы,True,ALM,Almaty
+Kеген,True,KEG,Kegen
+Алматы (Камен.плато),False,KAM,Almaty (Kamenskoe Plateau)
+Ассы,False,ASS,Assy
+Большое Алматинское озеро,False,BAL,Big Almaty Lake
+Есик,False,ESI,Esik
+Мынжилки,False,MYN,Mynzhylki
+Шымбулак,False,SHY,Shymbulak

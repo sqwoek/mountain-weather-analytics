@@ -1,0 +1,9 @@
+variable_a,variable_b,n_days,spearman_rho
+precip_mm,air_temp_mean_c,5856,-0.0919652290978694
+precip_mm,humidity_mean_pct,5856,0.38399354570127603
+precip_mm,wind_mean_ms,5856,-0.0537158781570103
+precip_mm,station_elevation_m,5856,0.16275248577051474
+snow_depth_cm,air_temp_mean_c,6065,-0.07833134616651978
+snow_depth_cm,humidity_mean_pct,6065,-0.1909516399206467
+snow_depth_cm,wind_mean_ms,6065,-0.1661419662091049
+snow_depth_cm,station_elevation_m,6065,0.32292378840829306

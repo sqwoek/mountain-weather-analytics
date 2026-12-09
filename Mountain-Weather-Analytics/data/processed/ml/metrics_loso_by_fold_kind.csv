@@ -1,0 +1,33 @@
+target,experiment,scheme,model,fold_kind,n,rmse,mae,bias,picp,interval_width
+Tmean,A,loso,T1a Ridge (fixed lapse),extrapolation,4384,4.5354857,3.6003332,-0.35065043,,
+Tmean,A,loso,T1a Ridge (fixed lapse),interpolation,12056,4.6801996,3.6678624,0.074509956,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),extrapolation,4384,4.0627823,3.192192,-0.37955377,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),interpolation,12056,4.5629096,3.5596154,0.070628986,,
+Tmean,A,loso,T2 Random Forest,extrapolation,4384,4.363793,3.469948,0.74022716,,
+Tmean,A,loso,T2 Random Forest,interpolation,12056,4.9507747,3.9147713,-0.17561725,,
+Tmean,A,loso,T3 XGBoost,extrapolation,4384,4.3864174,3.4870574,0.7530481,0.8647354014598541,15.212133
+Tmean,A,loso,T3 XGBoost,interpolation,12056,5.246146,4.159804,1.3889403,0.8911745189117452,15.365219
+Tmean,B,loso,T1a Ridge (fixed lapse),extrapolation,4384,3.7776387,2.9391663,0.48523656,,
+Tmean,B,loso,T1a Ridge (fixed lapse),interpolation,12056,3.7166173,2.8826046,-0.18961254,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),extrapolation,4384,3.807543,2.979963,0.53012323,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),interpolation,12056,3.7557766,2.9107728,-0.23456852,,
+Tmean,B,loso,T2 Random Forest,extrapolation,4384,4.476394,3.6062565,0.55369,,
+Tmean,B,loso,T2 Random Forest,interpolation,12056,3.8981097,3.0051339,0.2316205,,
+Tmean,B,loso,T3 XGBoost,extrapolation,4384,4.5151086,3.6690733,0.3206163,0.7901459854014599,13.667689
+Tmean,B,loso,T3 XGBoost,interpolation,12056,4.0631933,3.1536815,1.2115874,0.903699402786994,13.185933
+Tmin,A,loso,T1a Ridge (fixed lapse),extrapolation,4384,4.3947053,3.5100698,-1.0570829,,
+Tmin,A,loso,T1a Ridge (fixed lapse),interpolation,12056,5.113173,4.0315084,0.20177406,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),extrapolation,4384,4.18415,3.371833,-1.0853728,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),interpolation,12056,5.0528097,3.9774454,0.20259175,,
+Tmin,A,loso,T2 Random Forest,extrapolation,4384,4.2122097,3.2983563,0.33802235,,
+Tmin,A,loso,T2 Random Forest,interpolation,12056,5.897166,4.699685,-0.7009677,,
+Tmin,A,loso,T3 XGBoost,extrapolation,4384,4.2407866,3.3225367,0.34701306,0.8818430656934306,14.801914
+Tmin,A,loso,T3 XGBoost,interpolation,12056,6.2836003,5.017585,1.2032677,0.8244027869940279,15.376546
+Tmin,B,loso,T1a Ridge (fixed lapse),extrapolation,4384,3.8821096,2.9932916,-0.025510695,,
+Tmin,B,loso,T1a Ridge (fixed lapse),interpolation,12056,4.479541,3.540422,-0.090357445,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),extrapolation,4384,3.8788424,2.9894378,0.015916254,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),interpolation,12056,4.5253954,3.5750723,-0.14503166,,
+Tmin,B,loso,T2 Random Forest,extrapolation,4384,4.338553,3.42078,0.41496384,,
+Tmin,B,loso,T2 Random Forest,interpolation,12056,4.8954644,3.8418798,-0.2322245,,
+Tmin,B,loso,T3 XGBoost,extrapolation,4384,4.572629,3.6599572,-0.22568567,0.8578923357664233,13.765083
+Tmin,B,loso,T3 XGBoost,interpolation,12056,5.208273,4.1167245,1.168921,0.8440610484406105,13.833773

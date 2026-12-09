@@ -1,0 +1,103 @@
+target,experiment,scheme,model,regime,n,rmse,mae,bias,picp,interval_width
+Tmean,A,loso,T1a Ridge (fixed lapse),DJF inversion day,594,6.255558,5.078526,-0.5414058,,
+Tmean,A,loso,T1a Ridge (fixed lapse),DJF other day,490,5.2666264,3.9536128,2.099036,,
+Tmean,A,loso,T1a Ridge (fixed lapse),not DJF,3300,4.73248,3.828898,-1.5973117,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),DJF inversion day,594,6.4253483,5.234005,-2.344538,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),DJF other day,490,4.8475738,3.708491,0.36815056,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),not DJF,3300,4.521002,3.60596,-1.0201731,,
+Tmean,A,loso,T2 Random Forest,DJF inversion day,594,5.9679327,4.78828,-2.5943713,,
+Tmean,A,loso,T2 Random Forest,DJF other day,490,4.40432,3.4332733,-0.21644366,,
+Tmean,A,loso,T2 Random Forest,not DJF,3300,4.287574,3.3984883,-0.30997396,,
+Tmean,A,loso,T3 XGBoost,DJF inversion day,594,5.9960775,4.819865,-2.5534675,0.877104377104377,18.015589
+Tmean,A,loso,T3 XGBoost,DJF other day,490,4.4462304,3.4381962,-0.2849075,0.9571428571428572,18.150955
+Tmean,A,loso,T3 XGBoost,not DJF,3300,4.307671,3.4210913,-0.31586617,0.8842424242424243,15.114018
+Tmean,A,temporal,Ref station climatology,DJF inversion day,194,5.502391,4.364021,-1.3256807,,
+Tmean,A,temporal,Ref station climatology,DJF other day,168,5.34344,4.033218,1.9013981,,
+Tmean,A,temporal,Ref station climatology,not DJF,1100,4.074889,3.3291159,-0.7221654,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),DJF inversion day,194,5.9759,4.783695,-0.9028902,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),DJF other day,168,5.3032093,3.924949,2.2669,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),not DJF,1100,4.4931,3.721542,-1.9603602,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),DJF inversion day,194,6.2637625,5.0516973,-2.5401907,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),DJF other day,168,4.933999,3.7353063,0.70716363,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),not DJF,1100,4.302598,3.502848,-1.4350938,,
+Tmean,A,temporal,T2 Random Forest,DJF inversion day,194,6.2442265,4.871766,-1.416995,,
+Tmean,A,temporal,T2 Random Forest,DJF other day,168,5.2565813,4.0357533,1.4531386,,
+Tmean,A,temporal,T2 Random Forest,not DJF,1100,4.387546,3.5036802,-0.6920816,,
+Tmean,A,temporal,T3 XGBoost,DJF inversion day,194,6.163004,4.8159547,-1.6163516,0.9072164948453608,18.647745
+Tmean,A,temporal,T3 XGBoost,DJF other day,168,5.1268973,3.915757,1.3772116,0.9285714285714286,18.281708
+Tmean,A,temporal,T3 XGBoost,not DJF,1100,4.256056,3.405976,-0.63901,0.899090909090909,15.731305
+Tmean,B,loso,T1a Ridge (fixed lapse),DJF inversion day,594,4.125406,3.2873738,0.083135486,,
+Tmean,B,loso,T1a Ridge (fixed lapse),DJF other day,490,4.275062,3.351135,-0.4358522,,
+Tmean,B,loso,T1a Ridge (fixed lapse),not DJF,3300,3.3593404,2.6536624,-0.46855417,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),DJF inversion day,594,4.139674,3.2985744,0.06717342,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),DJF other day,490,4.280352,3.3506186,-0.41965437,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),not DJF,3300,3.359587,2.6512203,-0.47392523,,
+Tmean,B,loso,T2 Random Forest,DJF inversion day,594,4.0484223,3.3084347,-1.3437893,,
+Tmean,B,loso,T2 Random Forest,DJF other day,490,4.750246,3.8177156,-1.6486977,,
+Tmean,B,loso,T2 Random Forest,not DJF,3300,3.4865503,2.7213807,-0.50846183,,
+Tmean,B,loso,T3 XGBoost,DJF inversion day,594,4.081205,3.3176887,-1.9752018,0.9393939393939394,16.126192
+Tmean,B,loso,T3 XGBoost,DJF other day,490,4.9803963,4.069357,-2.399967,0.9408163265306122,15.963057
+Tmean,B,loso,T3 XGBoost,not DJF,3300,3.500038,2.79065,-0.6829169,0.8421212121212122,12.937692
+Tmean,B,temporal,T1a Ridge (fixed lapse),DJF inversion day,194,3.889089,3.0183625,-0.5539618,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),DJF other day,168,4.132153,3.3132656,-0.49978802,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),not DJF,1100,3.3494353,2.7121203,-1.6360292,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),DJF inversion day,194,3.8293056,2.9250035,-0.216591,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),DJF other day,168,4.105063,3.2696595,-0.29425177,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),not DJF,1100,3.3751268,2.7407703,-1.7256273,,
+Tmean,B,temporal,T2 Random Forest,DJF inversion day,194,3.9618587,2.8476453,-0.23984744,,
+Tmean,B,temporal,T2 Random Forest,DJF other day,168,4.3460107,3.3904634,-0.35587403,,
+Tmean,B,temporal,T2 Random Forest,not DJF,1100,3.9089174,3.0728147,-1.8456811,,
+Tmean,B,temporal,T3 XGBoost,DJF inversion day,194,4.0754633,3.053002,-0.30327702,0.9639175257731959,14.329766
+Tmean,B,temporal,T3 XGBoost,DJF other day,168,3.8284385,2.98768,-0.3396643,0.9523809523809523,14.550155
+Tmean,B,temporal,T3 XGBoost,not DJF,1100,3.5502958,2.8288953,-1.6137455,0.8118181818181818,12.539444
+Tmin,A,loso,T1a Ridge (fixed lapse),DJF inversion day,594,6.062953,4.8523774,-1.0521055,,
+Tmin,A,loso,T1a Ridge (fixed lapse),DJF other day,490,4.8697157,3.7527823,0.2949371,,
+Tmin,A,loso,T1a Ridge (fixed lapse),not DJF,3300,4.9147463,3.9853826,-2.234569,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),DJF inversion day,594,6.247426,5.0472803,-2.3305874,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),DJF other day,490,4.9673467,3.9320884,-0.92528343,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),not DJF,3300,4.726716,3.7919273,-1.8272842,,
+Tmin,A,loso,T2 Random Forest,DJF inversion day,594,5.7078533,4.578765,-2.4634511,,
+Tmin,A,loso,T2 Random Forest,DJF other day,490,4.622266,3.7209659,-1.2945008,,
+Tmin,A,loso,T2 Random Forest,not DJF,3300,4.1877956,3.3448277,-1.0880711,,
+Tmin,A,loso,T3 XGBoost,DJF inversion day,594,5.751004,4.6205597,-2.4868166,0.8602693602693603,17.812696
+Tmin,A,loso,T3 XGBoost,DJF other day,490,4.687694,3.7815516,-1.4343637,0.9408163265306122,18.006985
+Tmin,A,loso,T3 XGBoost,not DJF,3300,4.2044873,3.3635204,-1.0644143,0.8681818181818182,14.5344925
+Tmin,A,temporal,Ref station climatology,DJF inversion day,194,5.461895,4.2997003,-0.5940089,,
+Tmin,A,temporal,Ref station climatology,DJF other day,168,5.2563066,4.0322943,1.4130411,,
+Tmin,A,temporal,Ref station climatology,not DJF,1100,3.9894063,3.2345161,-0.5933127,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),DJF inversion day,194,6.006934,4.7456055,-0.99528867,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),DJF other day,168,4.981813,3.828397,0.9615499,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),not DJF,1100,4.7374725,3.890332,-2.475245,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),DJF inversion day,194,6.207617,4.97259,-2.165559,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),DJF other day,168,4.9740615,3.9233227,-0.14799727,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),not DJF,1100,4.5528283,3.6853898,-2.0583022,,
+Tmin,A,temporal,T2 Random Forest,DJF inversion day,194,5.9981866,4.7067747,-0.5867442,,
+Tmin,A,temporal,T2 Random Forest,DJF other day,168,4.959583,3.8211572,1.0037272,,
+Tmin,A,temporal,T2 Random Forest,not DJF,1100,4.3151355,3.4570444,-0.660214,,
+Tmin,A,temporal,T3 XGBoost,DJF inversion day,194,5.893136,4.6045685,-0.70974255,0.9072164948453608,18.241497
+Tmin,A,temporal,T3 XGBoost,DJF other day,168,4.884328,3.7394118,0.9825803,0.9404761904761905,17.822365
+Tmin,A,temporal,T3 XGBoost,not DJF,1100,4.159667,3.3497448,-0.5786682,0.9154545454545454,15.116138
+Tmin,B,loso,T1a Ridge (fixed lapse),DJF inversion day,594,4.5075645,3.5966718,-0.25815582,,
+Tmin,B,loso,T1a Ridge (fixed lapse),DJF other day,490,4.8150125,3.8885741,-1.4208784,,
+Tmin,B,loso,T1a Ridge (fixed lapse),not DJF,3300,3.8389373,3.0756614,-1.0706003,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),DJF inversion day,594,4.5194855,3.5983715,-0.1852363,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),DJF other day,490,4.79647,3.8565798,-1.3428397,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),not DJF,3300,3.8338208,3.0707495,-1.0951625,,
+Tmin,B,loso,T2 Random Forest,DJF inversion day,594,4.1536574,3.3949933,-1.6459656,,
+Tmin,B,loso,T2 Random Forest,DJF other day,490,5.041383,4.1464276,-2.374031,,
+Tmin,B,loso,T2 Random Forest,not DJF,3300,3.588591,2.8253942,-1.2112751,,
+Tmin,B,loso,T3 XGBoost,DJF inversion day,594,4.34756,3.562353,-2.1624458,0.9393939393939394,15.968234
+Tmin,B,loso,T3 XGBoost,DJF other day,490,5.5242944,4.5612655,-3.1127882,0.9306122448979591,16.31579
+Tmin,B,loso,T3 XGBoost,not DJF,3300,3.832936,3.094855,-1.7438756,0.850909090909091,13.14616
+Tmin,B,temporal,T1a Ridge (fixed lapse),DJF inversion day,194,4.4150906,3.4584038,-0.55700356,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),DJF other day,168,4.6279755,3.7491343,-1.1840291,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),not DJF,1100,3.8693016,3.1498375,-2.0206747,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),DJF inversion day,194,4.346689,3.3717868,-0.10440303,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),DJF other day,168,4.5633063,3.6467557,-0.910661,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),not DJF,1100,3.9089773,3.1886766,-2.1392348,,
+Tmin,B,temporal,T2 Random Forest,DJF inversion day,194,4.3443074,3.3186579,0.15459077,,
+Tmin,B,temporal,T2 Random Forest,DJF other day,168,4.5583024,3.6366222,-0.33386743,,
+Tmin,B,temporal,T2 Random Forest,not DJF,1100,3.8958445,3.03832,-1.5038365,,
+Tmin,B,temporal,T3 XGBoost,DJF inversion day,194,4.484493,3.4507647,0.24632865,0.9329896907216495,14.107343
+Tmin,B,temporal,T3 XGBoost,DJF other day,168,4.1588163,3.283013,-0.19588064,0.9464285714285714,14.758536
+Tmin,B,temporal,T3 XGBoost,not DJF,1100,3.7100248,2.9602938,-1.4022994,0.8181818181818182,12.614279

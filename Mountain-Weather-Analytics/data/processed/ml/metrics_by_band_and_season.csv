@@ -1,0 +1,409 @@
+target,experiment,scheme,model,elev_band,season,n,rmse,mae,bias,picp,interval_width
+Tmean,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),DJF,1626,6.0722985,4.7616034,1.6520697,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),JJA,1656,3.899168,3.2221787,-2.1634212,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),MAM,1656,4.841468,3.9150996,-0.89389807,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),SON,1638,4.953773,3.8772457,-0.14460702,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,1355,5.8233666,4.67379,1.0682296,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,1380,3.193189,2.6007562,0.90624577,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,1380,4.099425,3.257501,0.11726807,,
+Tmean,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,1365,4.3228836,3.398478,0.3022044,,
+Tmean,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),DJF,1084,5.179235,4.204428,-2.50081,,
+Tmean,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),JJA,1104,3.5048358,2.7750647,2.0002732,,
+Tmean,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),MAM,1104,4.2634325,3.4006505,0.10347573,,
+Tmean,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),SON,1092,4.1367974,3.3508165,-0.8328829,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,1626,5.7285123,4.4834366,-0.2120219,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,1656,3.3082798,2.6875062,-0.31662577,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,1656,4.8488474,3.9120598,-0.5427213,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),SON,1638,4.910678,3.909108,-0.53084236,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,1355,5.791306,4.637818,1.5712867,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,1380,3.112732,2.5496411,0.3916815,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,1380,4.0714335,3.233846,0.009608041,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,1365,4.3204136,3.4030344,0.40320736,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,1084,4.5268784,3.4979467,-0.39986768,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,1104,2.8959281,2.3531115,-0.13980848,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,1104,4.0579553,3.2295654,-0.30353853,,
+Tmean,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),SON,1092,3.9023783,3.1333144,-0.44455475,,
+Tmean,A,loso,T2 Random Forest,Low (<1500 m),DJF,1626,5.2635417,4.111984,-0.6460806,,
+Tmean,A,loso,T2 Random Forest,Low (<1500 m),JJA,1656,3.2426896,2.582998,0.44338158,,
+Tmean,A,loso,T2 Random Forest,Low (<1500 m),MAM,1656,4.589924,3.6770556,0.3220344,,
+Tmean,A,loso,T2 Random Forest,Low (<1500 m),SON,1638,4.690635,3.7152479,0.012626896,,
+Tmean,A,loso,T2 Random Forest,Mid (1500-2400 m),DJF,1355,6.7729406,5.7427983,-2.1496925,,
+Tmean,A,loso,T2 Random Forest,Mid (1500-2400 m),JJA,1380,4.1256633,3.4879107,-2.0150552,,
+Tmean,A,loso,T2 Random Forest,Mid (1500-2400 m),MAM,1380,4.7295866,3.877443,-1.8552278,,
+Tmean,A,loso,T2 Random Forest,Mid (1500-2400 m),SON,1365,5.4832287,4.273065,-1.8393823,,
+Tmean,A,loso,T2 Random Forest,High (>=2400 m),DJF,1084,4.8339868,3.7151542,2.38815,,
+Tmean,A,loso,T2 Random Forest,High (>=2400 m),JJA,1104,4.053126,3.3637137,3.1196349,,
+Tmean,A,loso,T2 Random Forest,High (>=2400 m),MAM,1104,4.588309,3.6419315,2.665914,,
+Tmean,A,loso,T2 Random Forest,High (>=2400 m),SON,1092,4.4191384,3.416256,2.453123,,
+Tmean,A,loso,T3 XGBoost,Low (<1500 m),DJF,1626,5.300099,4.13106,-0.62931913,0.9132841328413284,17.876104
+Tmean,A,loso,T3 XGBoost,Low (<1500 m),JJA,1656,3.276909,2.6179745,0.3909088,0.9070048309178744,13.884731
+Tmean,A,loso,T3 XGBoost,Low (<1500 m),MAM,1656,4.606761,3.681023,0.28539416,0.9106280193236715,16.361435
+Tmean,A,loso,T3 XGBoost,Low (<1500 m),SON,1638,4.702569,3.723347,0.08236311,0.9126984126984127,15.465689
+Tmean,A,loso,T3 XGBoost,Mid (1500-2400 m),DJF,1355,7.5622725,6.332626,0.9771829,0.8051660516605166,17.739677
+Tmean,A,loso,T3 XGBoost,Mid (1500-2400 m),JJA,1380,5.0850515,4.406332,2.1048255,0.8543478260869565,12.548796
+Tmean,A,loso,T3 XGBoost,Mid (1500-2400 m),MAM,1380,5.09226,4.137795,1.5189384,0.8775362318840579,15.1025715
+Tmean,A,loso,T3 XGBoost,Mid (1500-2400 m),SON,1365,5.685722,4.63934,1.3963776,0.841025641025641,14.704753
+Tmean,A,loso,T3 XGBoost,High (>=2400 m),DJF,1084,4.8177767,3.6924748,2.319572,0.9086715867158671,17.566536
+Tmean,A,loso,T3 XGBoost,High (>=2400 m),JJA,1104,3.9871464,3.283138,3.014216,0.8958333333333334,12.096907
+Tmean,A,loso,T3 XGBoost,High (>=2400 m),MAM,1104,4.648537,3.6857746,2.7424512,0.884963768115942,15.26865
+Tmean,A,loso,T3 XGBoost,High (>=2400 m),SON,1092,4.4555793,3.4708295,2.4854598,0.8836996336996337,14.582636
+Tmean,A,temporal,Ref station climatology,Low (<1500 m),DJF,543,5.4048543,4.171755,0.20910223,,
+Tmean,A,temporal,Ref station climatology,Low (<1500 m),JJA,552,2.9249065,2.3845465,-1.0094831,,
+Tmean,A,temporal,Ref station climatology,Low (<1500 m),MAM,552,4.5716815,3.7472978,-0.31569573,,
+Tmean,A,temporal,Ref station climatology,Low (<1500 m),SON,546,4.3331094,3.701274,-0.9626343,,
+Tmean,A,temporal,Ref station climatology,Mid (1500-2400 m),DJF,362,4.511426,3.5203521,0.53216547,,
+Tmean,A,temporal,Ref station climatology,Mid (1500-2400 m),JJA,368,2.739806,2.237355,-0.77041394,,
+Tmean,A,temporal,Ref station climatology,Mid (1500-2400 m),MAM,368,3.9397316,3.214387,-0.3236524,,
+Tmean,A,temporal,Ref station climatology,Mid (1500-2400 m),SON,364,3.9519336,3.2914255,-1.1859537,,
+Tmean,A,temporal,Ref station climatology,High (>=2400 m),DJF,362,4.441963,3.41781,0.076280795,,
+Tmean,A,temporal,Ref station climatology,High (>=2400 m),JJA,368,2.6493714,2.1482694,-0.947745,,
+Tmean,A,temporal,Ref station climatology,High (>=2400 m),MAM,368,3.9237375,3.1774056,-0.2664718,,
+Tmean,A,temporal,Ref station climatology,High (>=2400 m),SON,364,3.6982365,3.0544357,-0.6621758,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),DJF,543,5.771734,4.442036,1.3196254,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),JJA,552,3.9350715,3.291911,-2.8321323,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),MAM,552,4.6786385,3.7879436,-0.9576455,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),SON,546,4.3021035,3.5801678,-1.0191259,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,362,5.4804487,4.4570165,0.18124019,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,368,2.6526139,2.1667156,-0.4457837,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,368,4.016297,3.2854493,-0.39249262,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,364,4.1353335,3.3468626,-1.1474055,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),DJF,362,5.137014,4.3015003,-2.3886623,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),JJA,368,2.6794379,2.1918418,0.8943425,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),MAM,368,3.904678,3.1938632,-0.08361638,,
+Tmean,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),SON,364,4.2000513,3.4826074,-1.4874634,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,543,5.600217,4.327427,-0.37831038,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,552,3.0367994,2.4676101,-1.1451365,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,552,4.620741,3.7709832,-0.5902579,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),SON,546,4.5625906,3.8501625,-1.4129473,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,362,5.260686,4.2476463,0.5760761,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,368,2.8387282,2.3080888,-0.8381218,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,368,4.029913,3.2793975,-0.4779339,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,364,4.0127964,3.2762692,-1.0558631,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,362,4.490317,3.5349162,-0.5163932,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,368,2.6769557,2.167106,-0.965942,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,368,3.9322968,3.1889896,-0.48874122,,
+Tmean,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),SON,364,3.8223011,3.1685178,-1.0532687,,
+Tmean,A,temporal,T2 Random Forest,Low (<1500 m),DJF,543,5.810428,4.4551334,-0.013931916,,
+Tmean,A,temporal,T2 Random Forest,Low (<1500 m),JJA,552,3.0646062,2.5332563,-1.0576011,,
+Tmean,A,temporal,T2 Random Forest,Low (<1500 m),MAM,552,4.924842,3.904961,-0.19007234,,
+Tmean,A,temporal,T2 Random Forest,Low (<1500 m),SON,546,4.7121983,3.8976407,-0.83468866,,
+Tmean,A,temporal,T2 Random Forest,Mid (1500-2400 m),DJF,362,4.910041,3.8507612,-0.015663553,,
+Tmean,A,temporal,T2 Random Forest,Mid (1500-2400 m),JJA,368,2.7717397,2.2435372,-0.92960036,,
+Tmean,A,temporal,T2 Random Forest,Mid (1500-2400 m),MAM,368,4.21453,3.3789976,-0.06391069,,
+Tmean,A,temporal,T2 Random Forest,Mid (1500-2400 m),SON,364,4.017861,3.2966769,-0.9278964,,
+Tmean,A,temporal,T2 Random Forest,High (>=2400 m),DJF,362,4.7188087,3.7093537,-0.06423775,,
+Tmean,A,temporal,T2 Random Forest,High (>=2400 m),JJA,368,2.6973886,2.1980965,-0.9187538,,
+Tmean,A,temporal,T2 Random Forest,High (>=2400 m),MAM,368,4.1650033,3.3256752,-0.18776895,,
+Tmean,A,temporal,T2 Random Forest,High (>=2400 m),SON,364,3.8974495,3.1847763,-0.55442464,,
+Tmean,A,temporal,T3 XGBoost,Low (<1500 m),DJF,543,5.704226,4.3784227,-0.101463646,0.9171270718232044,18.27528
+Tmean,A,temporal,T3 XGBoost,Low (<1500 m),JJA,552,2.985178,2.4581752,-1.0517159,0.8804347826086957,13.858483
+Tmean,A,temporal,T3 XGBoost,Low (<1500 m),MAM,552,4.826314,3.8356063,-0.16723126,0.8713768115942029,16.356354
+Tmean,A,temporal,T3 XGBoost,Low (<1500 m),SON,546,4.5162644,3.7701478,-0.78734976,0.9413919413919414,16.181265
+Tmean,A,temporal,T3 XGBoost,Mid (1500-2400 m),DJF,362,4.8099546,3.7818146,-0.03509514,0.930939226519337,17.344847
+Tmean,A,temporal,T3 XGBoost,Mid (1500-2400 m),JJA,368,2.7806745,2.2724478,-1.0423113,0.8695652173913043,12.127811
+Tmean,A,temporal,T3 XGBoost,Mid (1500-2400 m),MAM,368,4.2176065,3.343673,-0.08886684,0.8831521739130435,14.128014
+Tmean,A,temporal,T3 XGBoost,Mid (1500-2400 m),SON,364,4.051057,3.3337939,-0.79879767,0.945054945054945,14.177447
+Tmean,A,temporal,T3 XGBoost,High (>=2400 m),DJF,362,4.6609178,3.6505485,-0.02112012,0.914364640883978,16.450476
+Tmean,A,temporal,T3 XGBoost,High (>=2400 m),JJA,368,2.69004,2.20022,-0.9016654,0.9538043478260869,11.453548
+Tmean,A,temporal,T3 XGBoost,High (>=2400 m),MAM,368,4.1791196,3.2923465,-0.18924226,0.907608695652174,14.35039
+Tmean,A,temporal,T3 XGBoost,High (>=2400 m),SON,364,3.86602,3.1857398,-0.5999922,0.9340659340659341,13.936527
+Tmean,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),DJF,1626,4.4316893,3.4474313,0.5247155,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),JJA,1656,2.5343788,1.9925163,0.53936875,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),MAM,1656,3.6491437,2.9323156,-0.6939376,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),SON,1638,3.7032983,2.9036696,-0.0040646573,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,1355,4.760177,3.8106287,0.5131976,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,1380,2.6454337,2.1212866,-0.58432186,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,1380,3.7663915,3.0277562,-1.5566707,,
+Tmean,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,1365,3.902891,3.1185257,-1.3897225,,
+Tmean,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),DJF,1084,4.597053,3.6215918,1.2086362,,
+Tmean,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),JJA,1104,2.608892,2.029271,1.0025249,,
+Tmean,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),MAM,1104,3.9347003,3.0474486,0.55914116,,
+Tmean,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),SON,1092,3.550226,2.8061876,0.34126592,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,1626,4.4412956,3.4540706,0.5300916,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,1656,2.5508976,2.0041978,0.5215449,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,1656,3.610454,2.8736963,-0.48789006,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),SON,1638,3.715286,2.9269555,-0.21369919,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,1355,4.8381815,3.885471,0.35576662,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,1380,2.640656,2.1168408,-0.57665795,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,1380,3.9103587,3.1366727,-1.7430391,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,1365,3.977495,3.1701927,-1.4579571,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,1084,4.5117235,3.5651555,0.90890247,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,1104,2.8534527,2.221631,1.4466301,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,1104,3.9389138,3.06464,0.3981359,,
+Tmean,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),SON,1092,3.6252275,2.862018,0.5639542,,
+Tmean,B,loso,T2 Random Forest,Low (<1500 m),DJF,1626,4.287869,3.4127755,-0.36126038,,
+Tmean,B,loso,T2 Random Forest,Low (<1500 m),JJA,1656,2.466802,1.9264342,-0.32008108,,
+Tmean,B,loso,T2 Random Forest,Low (<1500 m),MAM,1656,3.455515,2.7062407,-0.06304569,,
+Tmean,B,loso,T2 Random Forest,Low (<1500 m),SON,1638,3.658609,2.815243,-0.15781513,,
+Tmean,B,loso,T2 Random Forest,Mid (1500-2400 m),DJF,1355,5.731583,4.820448,-1.6777693,,
+Tmean,B,loso,T2 Random Forest,Mid (1500-2400 m),JJA,1380,2.6303895,2.1433485,-0.88944024,,
+Tmean,B,loso,T2 Random Forest,Mid (1500-2400 m),MAM,1380,3.7484875,3.0584097,-1.116733,,
+Tmean,B,loso,T2 Random Forest,Mid (1500-2400 m),SON,1365,4.0606484,3.1562736,-1.2052685,,
+Tmean,B,loso,T2 Random Forest,High (>=2400 m),DJF,1084,5.1621585,4.1144276,3.1697896,,
+Tmean,B,loso,T2 Random Forest,High (>=2400 m),JJA,1104,3.7675009,3.186869,3.0215478,,
+Tmean,B,loso,T2 Random Forest,High (>=2400 m),MAM,1104,4.9355397,3.829984,3.3910506,,
+Tmean,B,loso,T2 Random Forest,High (>=2400 m),SON,1092,4.484525,3.6468704,2.6297526,,
+Tmean,B,loso,T3 XGBoost,Low (<1500 m),DJF,1626,4.4835076,3.5863411,-0.5971099,0.9280442804428044,15.612781
+Tmean,B,loso,T3 XGBoost,Low (<1500 m),JJA,1656,2.691687,2.1429307,0.19907182,0.8556763285024155,12.204926
+Tmean,B,loso,T3 XGBoost,Low (<1500 m),MAM,1656,3.496085,2.7604704,0.13283117,0.9027777777777778,13.231367
+Tmean,B,loso,T3 XGBoost,Low (<1500 m),SON,1638,3.8385546,3.0251076,-0.037839733,0.8913308913308914,13.479843
+Tmean,B,loso,T3 XGBoost,Mid (1500-2400 m),DJF,1355,6.188065,5.3174,1.0624937,0.7276752767527676,15.095061
+Tmean,B,loso,T3 XGBoost,Mid (1500-2400 m),JJA,1380,2.613852,2.1444502,0.015663877,0.9181159420289855,10.677324
+Tmean,B,loso,T3 XGBoost,Mid (1500-2400 m),MAM,1380,3.991537,3.1959388,0.5237796,0.9123188405797101,13.01663
+Tmean,B,loso,T3 XGBoost,Mid (1500-2400 m),SON,1365,4.3323555,3.398033,0.31540716,0.8974358974358975,12.918155
+Tmean,B,loso,T3 XGBoost,High (>=2400 m),DJF,1084,5.0708513,4.0292697,3.240397,0.8431734317343174,15.803122
+Tmean,B,loso,T3 XGBoost,High (>=2400 m),JJA,1104,3.7992728,3.2734993,3.1478221,0.9003623188405797,10.843752
+Tmean,B,loso,T3 XGBoost,High (>=2400 m),MAM,1104,4.705241,3.661059,3.2105505,0.8369565217391305,13.719644
+Tmean,B,loso,T3 XGBoost,High (>=2400 m),SON,1092,4.5068927,3.6289783,3.066717,0.8324175824175825,13.064632
+Tmean,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),DJF,543,4.104028,3.1656451,-0.021028157,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),JJA,552,2.1556907,1.7367574,-0.7772661,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),MAM,552,3.7075696,3.0704846,-1.5145723,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),SON,546,3.468273,2.9040926,-1.4746733,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,362,4.2661185,3.4216797,-0.20008093,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,368,2.5832024,2.096206,-1.5673505,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,368,3.7854965,3.1366594,-2.0600693,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,364,3.8745553,3.2039795,-2.6643956,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),DJF,362,4.233343,3.383675,0.05104469,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),JJA,368,2.1614723,1.7295103,-0.49473858,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),MAM,368,3.6280403,2.9535062,-0.65381134,,
+Tmean,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),SON,364,3.440338,2.8092463,-1.0957861,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,543,4.097505,3.1376429,0.26586348,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,552,2.2618175,1.8284656,-0.9952037,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,552,3.6290042,3.0015593,-1.3462868,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),SON,546,3.5161831,2.9344058,-1.7052215,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,362,4.294662,3.453504,-0.27537626,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,368,2.5633657,2.0792816,-1.5494516,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,368,3.889446,3.2253666,-2.2000659,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,364,3.9020514,3.2218688,-2.7008562,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,362,4.231541,3.402859,-0.1657717,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,368,2.090772,1.6637396,-0.17650366,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,368,3.6793563,3.003959,-0.8962156,,
+Tmean,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),SON,364,3.4335709,2.7931187,-0.8606075,,
+Tmean,B,temporal,T2 Random Forest,Low (<1500 m),DJF,543,4.1772285,3.095683,-0.036328077,,
+Tmean,B,temporal,T2 Random Forest,Low (<1500 m),JJA,552,3.0293906,2.4447951,-2.148053,,
+Tmean,B,temporal,T2 Random Forest,Low (<1500 m),MAM,552,3.8335133,3.1480772,-0.9198479,,
+Tmean,B,temporal,T2 Random Forest,Low (<1500 m),SON,546,4.254207,3.1391587,-1.8342752,,
+Tmean,B,temporal,T2 Random Forest,Mid (1500-2400 m),DJF,362,3.9582684,3.031251,-0.02764098,,
+Tmean,B,temporal,T2 Random Forest,Mid (1500-2400 m),JJA,368,2.385369,1.9405974,-1.4500877,,
+Tmean,B,temporal,T2 Random Forest,Mid (1500-2400 m),MAM,368,3.464945,2.814104,-0.54239655,,
+Tmean,B,temporal,T2 Random Forest,Mid (1500-2400 m),SON,364,3.2922032,2.6693907,-1.4469496,,
+Tmean,B,temporal,T2 Random Forest,High (>=2400 m),DJF,362,4.0115366,3.2023015,-0.45518085,,
+Tmean,B,temporal,T2 Random Forest,High (>=2400 m),JJA,368,2.320333,1.9171718,-1.1523736,,
+Tmean,B,temporal,T2 Random Forest,High (>=2400 m),MAM,368,3.7094996,2.9674802,-0.32823414,,
+Tmean,B,temporal,T2 Random Forest,High (>=2400 m),SON,364,3.1365461,2.4990509,-0.5563751,,
+Tmean,B,temporal,T3 XGBoost,Low (<1500 m),DJF,543,4.008535,3.0162647,-0.16282806,0.9521178637200737,14.574703
+Tmean,B,temporal,T3 XGBoost,Low (<1500 m),JJA,552,2.7691026,2.1810954,-1.8420228,0.730072463768116,11.600354
+Tmean,B,temporal,T3 XGBoost,Low (<1500 m),MAM,552,3.6675348,3.0333638,-0.9289543,0.8478260869565217,12.6263485
+Tmean,B,temporal,T3 XGBoost,Low (<1500 m),SON,546,3.7089748,2.9086785,-1.5430223,0.9084249084249084,13.115719
+Tmean,B,temporal,T3 XGBoost,Mid (1500-2400 m),DJF,362,3.991083,3.0758934,-0.05807545,0.9392265193370166,15.554794
+Tmean,B,temporal,T3 XGBoost,Mid (1500-2400 m),JJA,368,2.3883564,1.9248763,-1.3259469,0.8233695652173914,10.587314
+Tmean,B,temporal,T3 XGBoost,Mid (1500-2400 m),MAM,368,3.4474776,2.8277445,-0.7397465,0.8994565217391305,12.345839
+Tmean,B,temporal,T3 XGBoost,Mid (1500-2400 m),SON,364,3.248209,2.5705893,-1.2994891,0.9532967032967034,12.435431
+Tmean,B,temporal,T3 XGBoost,High (>=2400 m),DJF,362,3.9946387,3.1503444,-0.46059915,0.919889502762431,15.506119
+Tmean,B,temporal,T3 XGBoost,High (>=2400 m),JJA,368,2.2768655,1.8601451,-1.1036505,0.9510869565217391,10.772757
+Tmean,B,temporal,T3 XGBoost,High (>=2400 m),MAM,368,3.6104863,2.8965175,-0.672592,0.9429347826086957,14.087344
+Tmean,B,temporal,T3 XGBoost,High (>=2400 m),SON,364,3.191286,2.5414572,-0.6301927,0.9560439560439561,13.111543
+Tmin,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),DJF,1626,5.7783217,4.512201,0.7283571,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),JJA,1656,4.1634893,3.3714938,-2.2531652,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),MAM,1656,4.787759,3.833553,-1.3128495,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Low (<1500 m),SON,1638,4.9816675,3.9256241,-0.5697109,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,1355,7.170742,5.967188,1.869959,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,1380,4.0694966,3.3372593,1.8361461,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,1380,4.5271764,3.6172798,0.7859238,,
+Tmin,A,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,1365,5.254869,4.224845,1.0807419,,
+Tmin,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),DJF,1084,5.2785864,4.3634477,-2.3684719,,
+Tmin,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),JJA,1104,2.8710196,2.3025868,0.5954532,,
+Tmin,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),MAM,1104,4.242569,3.3774629,-0.5257966,,
+Tmin,A,loso,T1a Ridge (fixed lapse),High (>=2400 m),SON,1092,4.341525,3.5192091,-1.5424963,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,1626,5.679209,4.4951744,-0.59528565,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,1656,3.7231536,2.9975336,-0.94435793,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,1656,4.7538247,3.8038146,-0.9441612,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Low (<1500 m),SON,1638,5.0116096,3.9867177,-0.9650545,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,1355,7.17413,5.95025,2.2091112,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,1380,3.9836571,3.3084233,1.4852865,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,1380,4.511417,3.5994973,0.67598134,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,1365,5.256011,4.21956,1.1820397,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,1084,4.7360454,3.756505,-0.90139717,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,1104,3.0666046,2.5191903,-0.88761526,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,1104,4.244551,3.40479,-0.9051905,,
+Tmin,A,loso,T1b Ridge (seasonal lapse),High (>=2400 m),SON,1092,4.1233983,3.3557005,-1.1655264,,
+Tmin,A,loso,T2 Random Forest,Low (<1500 m),DJF,1626,5.2504363,4.1635604,-0.7386617,,
+Tmin,A,loso,T2 Random Forest,Low (<1500 m),JJA,1656,3.408029,2.7656882,-0.13788472,,
+Tmin,A,loso,T2 Random Forest,Low (<1500 m),MAM,1656,4.3194284,3.4313545,-0.070837155,,
+Tmin,A,loso,T2 Random Forest,Low (<1500 m),SON,1638,4.609418,3.6424367,-0.44245857,,
+Tmin,A,loso,T2 Random Forest,Mid (1500-2400 m),DJF,1355,9.037223,7.8749833,-3.1865199,,
+Tmin,A,loso,T2 Random Forest,Mid (1500-2400 m),JJA,1380,5.5771265,4.920863,-2.7226508,,
+Tmin,A,loso,T2 Random Forest,Mid (1500-2400 m),MAM,1380,6.0048537,5.148923,-2.656131,,
+Tmin,A,loso,T2 Random Forest,Mid (1500-2400 m),SON,1365,7.431779,6.1603165,-3.1123512,,
+Tmin,A,loso,T2 Random Forest,High (>=2400 m),DJF,1084,5.1134515,3.892475,2.6554234,,
+Tmin,A,loso,T2 Random Forest,High (>=2400 m),JJA,1104,3.6447937,2.9711561,2.616033,,
+Tmin,A,loso,T2 Random Forest,High (>=2400 m),MAM,1104,4.621425,3.5531971,2.602262,,
+Tmin,A,loso,T2 Random Forest,High (>=2400 m),SON,1092,4.4849076,3.4091303,2.4283998,,
+Tmin,A,loso,T3 XGBoost,Low (<1500 m),DJF,1626,5.297647,4.2011886,-0.7745361,0.8997539975399754,17.591747
+Tmin,A,loso,T3 XGBoost,Low (<1500 m),JJA,1656,3.4187486,2.7691748,-0.15862156,0.8900966183574879,13.460954
+Tmin,A,loso,T3 XGBoost,Low (<1500 m),MAM,1656,4.352381,3.4519963,-0.06893585,0.9064009661835749,15.541465
+Tmin,A,loso,T3 XGBoost,Low (<1500 m),SON,1638,4.644057,3.674162,-0.34765133,0.8943833943833944,14.987306
+Tmin,A,loso,T3 XGBoost,Mid (1500-2400 m),DJF,1355,9.684543,8.31357,0.5790355,0.6981549815498155,18.425446
+Tmin,A,loso,T3 XGBoost,Mid (1500-2400 m),JJA,1380,6.8914447,6.222096,2.150806,0.6615942028985508,12.471218
+Tmin,A,loso,T3 XGBoost,Mid (1500-2400 m),MAM,1380,6.570587,5.6553864,1.3549331,0.8057971014492754,15.105215
+Tmin,A,loso,T3 XGBoost,Mid (1500-2400 m),SON,1365,7.7690473,6.6926627,1.0542676,0.6879120879120879,15.025559
+Tmin,A,loso,T3 XGBoost,High (>=2400 m),DJF,1084,5.072771,3.832096,2.5709777,0.9049815498154982,17.446793
+Tmin,A,loso,T3 XGBoost,High (>=2400 m),JJA,1104,3.590901,2.9048135,2.5247326,0.9320652173913043,12.277905
+Tmin,A,loso,T3 XGBoost,High (>=2400 m),MAM,1104,4.6873755,3.6033342,2.6715581,0.8894927536231884,15.20039
+Tmin,A,loso,T3 XGBoost,High (>=2400 m),SON,1092,4.508144,3.457919,2.4252293,0.9157509157509157,14.935562
+Tmin,A,temporal,Ref station climatology,Low (<1500 m),DJF,543,5.3499537,4.1525273,0.32727677,,
+Tmin,A,temporal,Ref station climatology,Low (<1500 m),JJA,552,3.0974748,2.5026996,-1.1747067,,
+Tmin,A,temporal,Ref station climatology,Low (<1500 m),MAM,552,4.169609,3.3481739,-0.2364761,,
+Tmin,A,temporal,Ref station climatology,Low (<1500 m),SON,546,4.4692054,3.794977,-0.99004245,,
+Tmin,A,temporal,Ref station climatology,Mid (1500-2400 m),DJF,362,5.1234474,4.045616,0.9838377,,
+Tmin,A,temporal,Ref station climatology,Mid (1500-2400 m),JJA,368,2.614676,2.0903568,-0.82317924,,
+Tmin,A,temporal,Ref station climatology,Mid (1500-2400 m),MAM,368,3.7200146,2.8949103,-0.35997245,,
+Tmin,A,temporal,Ref station climatology,Mid (1500-2400 m),SON,364,4.0867915,3.397447,-1.2762626,,
+Tmin,A,temporal,Ref station climatology,High (>=2400 m),DJF,362,4.716414,3.7065673,0.31488773,,
+Tmin,A,temporal,Ref station climatology,High (>=2400 m),JJA,368,2.5218632,2.0335588,-0.94810545,,
+Tmin,A,temporal,Ref station climatology,High (>=2400 m),MAM,368,3.9421453,3.0875726,-0.14459911,,
+Tmin,A,temporal,Ref station climatology,High (>=2400 m),SON,364,3.8828292,3.1566095,-0.77713585,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),DJF,543,5.614085,4.332851,0.73654217,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),JJA,552,4.315904,3.5618255,-3.1503184,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),MAM,552,4.419068,3.5386279,-1.2901264,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Low (<1500 m),SON,546,4.6278353,3.8095212,-1.491876,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,362,6.5722895,5.4408865,0.78546876,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,368,2.931909,2.3531618,-0.17233598,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,368,4.0322676,3.0950918,-0.15018769,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,364,4.6370106,3.698912,-1.0382249,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),DJF,362,5.1324143,4.3581724,-1.8251714,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),JJA,368,2.3991578,1.9475734,-0.33606568,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),MAM,368,3.8807893,3.040715,-0.38647175,,
+Tmin,A,temporal,T1a Ridge (fixed lapse),High (>=2400 m),SON,364,4.500395,3.7133799,-2.0743568,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,543,5.5804515,4.370461,-0.4696881,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,552,3.5887134,2.8920252,-1.8853946,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,552,4.333676,3.4570284,-0.88987,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),SON,546,4.864573,4.0357466,-1.8440639,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,362,6.4126344,5.2843547,0.9683454,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,368,3.113481,2.5051343,-0.36934662,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,368,4.070391,3.1202488,-0.2394787,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,364,4.5422544,3.6355903,-0.9616098,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,362,4.7646093,3.8911457,-0.66162723,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,368,2.8513753,2.2994132,-1.5651575,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,368,4.0142574,3.1581328,-0.8213685,,
+Tmin,A,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),SON,364,4.1849446,3.4640522,-1.6950197,,
+Tmin,A,temporal,T2 Random Forest,Low (<1500 m),DJF,543,5.5767393,4.311717,0.16552919,,
+Tmin,A,temporal,T2 Random Forest,Low (<1500 m),JJA,552,3.354364,2.74857,-1.1797702,,
+Tmin,A,temporal,T2 Random Forest,Low (<1500 m),MAM,552,4.460475,3.510663,-0.14561506,,
+Tmin,A,temporal,T2 Random Forest,Low (<1500 m),SON,546,4.7708154,3.942884,-0.9315475,,
+Tmin,A,temporal,T2 Random Forest,Mid (1500-2400 m),DJF,362,5.384874,4.2367616,0.3312814,,
+Tmin,A,temporal,T2 Random Forest,Mid (1500-2400 m),JJA,368,2.7434452,2.1945784,-1.0020101,,
+Tmin,A,temporal,T2 Random Forest,Mid (1500-2400 m),MAM,368,4.1900954,3.227728,0.0047760205,,
+Tmin,A,temporal,T2 Random Forest,Mid (1500-2400 m),SON,364,4.1362295,3.329011,-0.8962187,,
+Tmin,A,temporal,T2 Random Forest,High (>=2400 m),DJF,362,4.8073964,3.6982138,0.20776208,,
+Tmin,A,temporal,T2 Random Forest,High (>=2400 m),JJA,368,2.6297088,2.105888,-0.94338,,
+Tmin,A,temporal,T2 Random Forest,High (>=2400 m),MAM,368,4.1531973,3.2642837,-0.03336065,,
+Tmin,A,temporal,T2 Random Forest,High (>=2400 m),SON,364,4.1383038,3.2987688,-0.71454996,,
+Tmin,A,temporal,T3 XGBoost,Low (<1500 m),DJF,543,5.479463,4.2037916,0.0659657,0.9244935543278084,17.936346
+Tmin,A,temporal,T3 XGBoost,Low (<1500 m),JJA,552,3.1989226,2.6216326,-1.1700902,0.9003623188405797,13.740875
+Tmin,A,temporal,T3 XGBoost,Low (<1500 m),MAM,552,4.3957596,3.4848325,-0.08907743,0.9148550724637681,15.910156
+Tmin,A,temporal,T3 XGBoost,Low (<1500 m),SON,546,4.5751324,3.8149495,-0.9162672,0.9358974358974359,15.374199
+Tmin,A,temporal,T3 XGBoost,Mid (1500-2400 m),DJF,362,5.2787547,4.137939,0.2487204,0.9281767955801105,18.119617
+Tmin,A,temporal,T3 XGBoost,Mid (1500-2400 m),JJA,368,2.7837276,2.261267,-1.1381813,0.8885869565217391,12.593127
+Tmin,A,temporal,T3 XGBoost,Mid (1500-2400 m),MAM,368,4.061129,3.0851517,0.0021501405,0.9130434782608695,14.536934
+Tmin,A,temporal,T3 XGBoost,Mid (1500-2400 m),SON,364,4.0776057,3.3146808,-0.8124091,0.9395604395604396,14.9167185
+Tmin,A,temporal,T3 XGBoost,High (>=2400 m),DJF,362,4.7292337,3.6476283,0.24582677,0.8977900552486188,16.172852
+Tmin,A,temporal,T3 XGBoost,High (>=2400 m),JJA,368,2.592142,2.0768516,-0.95613563,0.9456521739130435,11.202085
+Tmin,A,temporal,T3 XGBoost,High (>=2400 m),MAM,368,4.1729317,3.255927,-0.060170002,0.9103260869565217,14.6128235
+Tmin,A,temporal,T3 XGBoost,High (>=2400 m),SON,364,4.0773387,3.2799222,-0.6820517,0.9313186813186813,13.649811
+Tmin,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),DJF,1626,4.8534775,3.848092,-0.011054808,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),JJA,1656,2.9746757,2.3457108,-0.12076689,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),MAM,1656,4.1788573,3.3888056,-1.057661,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Low (<1500 m),SON,1638,4.182075,3.3460326,-0.30409104,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,1355,6.258457,5.1436357,1.3364177,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,1380,3.7279286,3.1412477,0.56528884,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,1380,4.4213853,3.5924656,-0.6342437,,
+Tmin,B,loso,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,1365,4.876156,3.9253252,-0.37705562,,
+Tmin,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),DJF,1084,4.6544147,3.576821,0.6460066,,
+Tmin,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),JJA,1104,2.529208,1.9954717,-0.058427237,,
+Tmin,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),MAM,1104,4.234761,3.310353,-0.01725884,,
+Tmin,B,loso,T1a Ridge (fixed lapse),High (>=2400 m),SON,1092,3.7600884,2.945637,-0.5049049,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,1626,4.8633904,3.8454366,0.087372005,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,1656,2.9783516,2.347378,-0.20541726,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,1656,4.1157393,3.3156824,-0.77946883,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Low (<1500 m),SON,1638,4.1911764,3.3662798,-0.5914392,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,1355,6.348921,5.2504845,1.1236671,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,1380,3.7390523,3.1490035,0.58527195,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,1380,4.584113,3.712389,-0.88066214,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,1365,4.987653,4.018196,-0.4717526,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,1084,4.627658,3.5725064,0.33079478,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,1104,2.5569906,1.9857478,0.4134061,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,1104,4.2605734,3.3524108,-0.2327383,,
+Tmin,B,loso,T1b Ridge (seasonal lapse),High (>=2400 m),SON,1092,3.7727132,2.9562287,-0.22900185,,
+Tmin,B,loso,T2 Random Forest,Low (<1500 m),DJF,1626,4.5786996,3.6723804,-0.5861068,,
+Tmin,B,loso,T2 Random Forest,Low (<1500 m),JJA,1656,2.9335327,2.3505456,-0.8035127,,
+Tmin,B,loso,T2 Random Forest,Low (<1500 m),MAM,1656,3.548489,2.7606933,-0.22212413,,
+Tmin,B,loso,T2 Random Forest,Low (<1500 m),SON,1638,3.8396637,2.976234,-0.33973974,,
+Tmin,B,loso,T2 Random Forest,Mid (1500-2400 m),DJF,1355,7.6682634,6.5823994,-2.2613919,,
+Tmin,B,loso,T2 Random Forest,Mid (1500-2400 m),JJA,1380,4.497857,3.883681,-1.6586113,,
+Tmin,B,loso,T2 Random Forest,Mid (1500-2400 m),MAM,1380,5.067568,4.294761,-1.6844676,,
+Tmin,B,loso,T2 Random Forest,Mid (1500-2400 m),SON,1365,5.519166,4.4532895,-1.8998108,,
+Tmin,B,loso,T2 Random Forest,High (>=2400 m),DJF,1084,5.3990226,4.1899695,3.186969,,
+Tmin,B,loso,T2 Random Forest,High (>=2400 m),JJA,1104,3.814528,3.1704803,2.9948683,,
+Tmin,B,loso,T2 Random Forest,High (>=2400 m),MAM,1104,4.8143845,3.6241314,2.9537108,,
+Tmin,B,loso,T2 Random Forest,High (>=2400 m),SON,1092,4.30568,3.3667672,2.2677946,,
+Tmin,B,loso,T3 XGBoost,Low (<1500 m),DJF,1626,4.9818945,4.010488,-0.6730294,0.9188191881918819,15.789099
+Tmin,B,loso,T3 XGBoost,Low (<1500 m),JJA,1656,3.1951566,2.5906103,-0.6831808,0.856280193236715,12.180865
+Tmin,B,loso,T3 XGBoost,Low (<1500 m),MAM,1656,3.8841388,3.1014814,-0.37612706,0.9015700483091788,13.393407
+Tmin,B,loso,T3 XGBoost,Low (<1500 m),SON,1638,4.2304025,3.374196,-0.3737875,0.8937728937728938,13.763359
+Tmin,B,loso,T3 XGBoost,Mid (1500-2400 m),DJF,1355,8.280989,7.1918483,1.147405,0.6442804428044281,16.247692
+Tmin,B,loso,T3 XGBoost,Mid (1500-2400 m),JJA,1380,4.4773717,3.9393647,0.5044389,0.7847826086956522,11.331728
+Tmin,B,loso,T3 XGBoost,Mid (1500-2400 m),MAM,1380,5.6809297,4.8012605,0.77982867,0.7927536231884058,13.436618
+Tmin,B,loso,T3 XGBoost,Mid (1500-2400 m),SON,1365,6.1356354,5.1646132,0.47523713,0.7633699633699633,13.661343
+Tmin,B,loso,T3 XGBoost,High (>=2400 m),DJF,1084,5.3053465,4.1327486,3.2336104,0.8865313653136532,16.374176
+Tmin,B,loso,T3 XGBoost,High (>=2400 m),JJA,1104,3.453649,2.814876,2.5673742,0.9447463768115942,11.615265
+Tmin,B,loso,T3 XGBoost,High (>=2400 m),MAM,1104,4.73295,3.5474489,2.8804176,0.8840579710144928,14.5075865
+Tmin,B,loso,T3 XGBoost,High (>=2400 m),SON,1092,4.5109487,3.5181067,2.8100839,0.9120879120879121,13.850481
+Tmin,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),DJF,543,4.5610895,3.5849717,-0.29447392,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),JJA,552,2.8585243,2.279627,-1.3908001,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),MAM,552,3.9693158,3.2627819,-1.6528709,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Low (<1500 m),SON,546,4.1366634,3.420151,-1.7557722,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),DJF,362,5.447976,4.445526,0.22028622,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),JJA,368,3.0886197,2.54481,-1.0563504,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),MAM,368,4.0415697,3.2800555,-1.6182352,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),Mid (1500-2400 m),SON,364,4.4332757,3.6158504,-2.4134576,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),DJF,362,4.6571107,3.6633031,0.069502614,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),JJA,368,2.5942924,2.06532,-1.277914,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),MAM,368,4.08337,3.3385122,-0.75004536,,
+Tmin,B,temporal,T1a Ridge (fixed lapse),High (>=2400 m),SON,364,4.0013423,3.2035663,-1.7208762,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),DJF,543,4.5432878,3.5365953,0.08953905,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),JJA,552,3.0003908,2.4018142,-1.6792753,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),MAM,552,3.8834033,3.1772904,-1.4460615,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Low (<1500 m),SON,546,4.190353,3.4560742,-2.044065,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),DJF,362,5.4864335,4.487365,0.11509848,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),JJA,368,3.069734,2.5311353,-1.0292488,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),MAM,368,4.1776795,3.3951373,-1.8020134,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),Mid (1500-2400 m),SON,364,4.467436,3.6445248,-2.4681962,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),DJF,362,4.6679945,3.7102368,-0.22767136,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),JJA,368,2.3929052,1.9016156,-0.84803057,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),MAM,368,4.156044,3.414562,-1.0548896,,
+Tmin,B,temporal,T1b Ridge (seasonal lapse),High (>=2400 m),SON,364,3.9598727,3.1715178,-1.4295518,,
+Tmin,B,temporal,T2 Random Forest,Low (<1500 m),DJF,543,4.500635,3.4309509,0.15602085,,
+Tmin,B,temporal,T2 Random Forest,Low (<1500 m),JJA,552,3.0802488,2.4513376,-1.9165459,,
+Tmin,B,temporal,T2 Random Forest,Low (<1500 m),MAM,552,3.7297075,2.9991877,-0.54634964,,
+Tmin,B,temporal,T2 Random Forest,Low (<1500 m),SON,546,4.4754276,3.4117076,-1.6487339,,
+Tmin,B,temporal,T2 Random Forest,Mid (1500-2400 m),DJF,362,4.467899,3.4725285,0.4314816,,
+Tmin,B,temporal,T2 Random Forest,Mid (1500-2400 m),JJA,368,2.7168164,2.204569,-1.5704908,,
+Tmin,B,temporal,T2 Random Forest,Mid (1500-2400 m),MAM,368,3.9749591,3.1160855,-0.526477,,
+Tmin,B,temporal,T2 Random Forest,Mid (1500-2400 m),SON,364,3.8534489,3.0101469,-1.4583784,,
+Tmin,B,temporal,T2 Random Forest,High (>=2400 m),DJF,362,4.295844,3.40485,-0.23896992,,
+Tmin,B,temporal,T2 Random Forest,High (>=2400 m),JJA,368,2.4314823,1.9387072,-1.045388,,
+Tmin,B,temporal,T2 Random Forest,High (>=2400 m),MAM,368,3.947258,3.0696273,-0.021618359,,
+Tmin,B,temporal,T2 Random Forest,High (>=2400 m),SON,364,3.6861377,2.8546267,-0.47034374,,
+Tmin,B,temporal,T3 XGBoost,Low (<1500 m),DJF,543,4.39169,3.3497045,0.058057304,0.9373848987108656,14.692237
+Tmin,B,temporal,T3 XGBoost,Low (<1500 m),JJA,552,2.995623,2.3864763,-1.7561438,0.7355072463768116,11.626765
+Tmin,B,temporal,T3 XGBoost,Low (<1500 m),MAM,552,3.7363024,3.0343215,-0.66464394,0.894927536231884,12.990922
+Tmin,B,temporal,T3 XGBoost,Low (<1500 m),SON,546,4.1385365,3.300134,-1.6805582,0.8772893772893773,13.113973
+Tmin,B,temporal,T3 XGBoost,Mid (1500-2400 m),DJF,362,4.5895777,3.5668814,0.3773416,0.914364640883978,17.144987
+Tmin,B,temporal,T3 XGBoost,Mid (1500-2400 m),JJA,368,2.6088188,2.0806372,-1.2744405,0.8668478260869565,12.159876
+Tmin,B,temporal,T3 XGBoost,Mid (1500-2400 m),MAM,368,3.8606951,2.978201,-0.33214456,0.9130434782608695,13.904516
+Tmin,B,temporal,T3 XGBoost,Mid (1500-2400 m),SON,364,3.7887266,2.9973001,-1.1228095,0.9423076923076923,14.007041
+Tmin,B,temporal,T3 XGBoost,High (>=2400 m),DJF,362,4.219261,3.286552,-0.14440893,0.9060773480662984,15.740437
+Tmin,B,temporal,T3 XGBoost,High (>=2400 m),JJA,368,2.4720464,1.9505867,-1.1447175,0.9266304347826086,10.747807
+Tmin,B,temporal,T3 XGBoost,High (>=2400 m),MAM,368,3.802305,2.987056,-0.31619933,0.9184782608695652,14.429246
+Tmin,B,temporal,T3 XGBoost,High (>=2400 m),SON,364,3.7276986,2.9560137,-0.67872864,0.945054945054945,13.210213

@@ -1,0 +1,9 @@
+variant,model,n_train,stations,train_first_date,train_last_date
+A,T1a_Ridge_fixed,15344,7,2020-01-01,2025-12-31
+A,T1b_Ridge_seasonal,15344,7,2020-01-01,2025-12-31
+A,T2_RandomForest,15344,7,2020-01-01,2025-12-31
+A,T3_XGBoost,15344,7,2020-01-01,2025-12-31
+B,T1a_Ridge_fixed,15344,7,2020-01-01,2025-12-31
+B,T1b_Ridge_seasonal,15344,7,2020-01-01,2025-12-31
+B,T2_RandomForest,15344,7,2020-01-01,2025-12-31
+B,T3_XGBoost,15344,7,2020-01-01,2025-12-31

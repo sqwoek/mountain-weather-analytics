@@ -1,0 +1,17 @@
+target,experiment,scheme,model,rmse_macro
+Tmean,A,loso,T1a Ridge (fixed lapse),4.6077003
+Tmean,A,loso,T1b Ridge (seasonal lapse),4.414341
+Tmean,A,loso,T2 Random Forest,4.800318
+Tmean,A,loso,T3 XGBoost,4.928962
+Tmean,B,loso,T1a Ridge (fixed lapse),3.704995
+Tmean,B,loso,T1b Ridge (seasonal lapse),3.734725
+Tmean,B,loso,T2 Random Forest,4.0397487
+Tmean,B,loso,T3 XGBoost,4.1414986
+Tmin,A,loso,T1a Ridge (fixed lapse),4.982664
+Tmin,A,loso,T1b Ridge (seasonal lapse),4.885872
+Tmin,A,loso,T2 Random Forest,5.4686604
+Tmin,A,loso,T3 XGBoost,5.5330825
+Tmin,B,loso,T1a Ridge (fixed lapse),4.377614
+Tmin,B,loso,T1b Ridge (seasonal lapse),4.4043384
+Tmin,B,loso,T2 Random Forest,4.777061
+Tmin,B,loso,T3 XGBoost,4.932619
